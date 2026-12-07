@@ -1,0 +1,11 @@
+{
+  "name": "slovenskypravopis",
+  "owner": { "name": "slovenskypravopis" },
+  "plugins": [
+    {
+      "name": "slovenskypravopis",
+      "source": "./",
+      "description": "Slovak spelling, punctuation and capitalisation checks against Pravidlá slovenského pravopisu."
+    }
+  ]
+}
