@@ -2,7 +2,7 @@
 
 Claude Code skill: kontrola slovenského pravopisu podľa [Pravidiel slovenského pravopisu](https://www.juls.savba.sk/psp_2013.html).
 
-A Claude Code skill that proofreads Slovak spelling, punctuation and capitalisation.
+A Claude Code plugin that proofreads Slovak spelling, punctuation and capitalisation, then runs a naturalness pass so copy does not read as translated or machine-written (calques, bohemisms, stiff phrasing). The naturalness pass is heuristic, not norm; the skill says which advice is sourced.
 
 ## Install
 
@@ -14,7 +14,7 @@ Then run `/reload-plugins` and use `/slovenskypravopis:slovenskypravopis`, or ju
 
 ## What it uses
 
-- A short checklist written for this skill.
+- A short checklist written for this skill, and a style checklist for the naturalness pass (word lists adapted from public guides and community repos, credited in the skill; the `kalky` data is CC BY 4.0).
 - The rules PDF, downloaded from JÚĽŠ SAV to `~/.cache/slovenskypravopis/` on first use.
 - Single-word lookups at [slovnik.juls.savba.sk](https://slovnik.juls.savba.sk/). The portal publicly lists recently searched words.
 

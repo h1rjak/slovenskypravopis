@@ -1,7 +1,8 @@
 {
   "name": "slovenskypravopis",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "MIT",
   "author": { "name": "h1rjak" },
-  "description": "Slovak spelling, punctuation and capitalisation checks against Pravidlá slovenského pravopisu."
+  "repository": "https://github.com/h1rjak/slovenskypravopis",
+  "description": "Slovak spelling, punctuation and capitalisation checks against Pravidlá slovenského pravopisu, plus a naturalness pass for Slovak copy."
 }

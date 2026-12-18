@@ -1,11 +1,12 @@
 {
   "name": "slovenskypravopis",
   "owner": { "name": "slovenskypravopis" },
+  "metadata": { "description": "Slovak spelling and style checking for Claude Code." },
   "plugins": [
     {
       "name": "slovenskypravopis",
       "source": "./",
-      "description": "Slovak spelling, punctuation and capitalisation checks against Pravidlá slovenského pravopisu."
+      "description": "Slovak spelling, punctuation and capitalisation checks against Pravidlá slovenského pravopisu, plus a naturalness pass for Slovak copy."
     }
   ]
 }
