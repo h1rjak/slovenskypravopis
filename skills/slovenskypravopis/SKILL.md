@@ -55,6 +55,13 @@ Page numbers below are PDF pages. References such as `s. 96` inside the PDF text
 - Repeated conjunctions (`aj – aj, buď – alebo, ani – ani`): comma before the second and later ones.
 - No comma in a comparison without a verb: `lepšie ako vlani`.
 - One-line address: commas between the parts.
+- Set off hodnotiace častice that express the speaker's stance on the whole sentence: `Bohužiaľ, teraz sa musíme rozlúčiť.` `Bude to, naopak, veľké potešenie.` A particle tied to one word takes none: `Iste bude mať radosť.` `Bol zrejme vzrušený.` Also set off kontaktové výrazy: `Vieš, to sa nepatrí.` `Pomôžte mi, prosím vás.`
+- `Po prvé, po druhé` usually take no comma (`Po prvé nie je to pravda a po druhé…`); with stress they stand alone and do.
+- Set off a voľný (omissible) prívlastok, doplnok and prístavok: `Chlapci, synovia, kráčali za ním.` `Váhostav, a. s., Žilina`. A tesný prívlastok takes none: `Dom postavený na piesku sa zrúti.`, nor `my Slováci`, `jazyky ako slovenčina a čeština`. Introduced by `napr., resp., t. j., čiže, ako`: comma before, and after if the sentence goes on. After `resp., eventuálne, prípadne` plus a single word, no closing comma: `ojazdené, resp. aj nové auto`.
+- Set off rozvité prechodníkové konštrukcie and `stručne povedané, pravdu povediac`.
+- No comma before a question word standing alone or in `mať kde/čo/koho` constructions: `Nevedel ako.` `Mám kde bývať.` `Nebolo čo robiť.` But with an infinitive clause there is one: `Nevedel, ako sa zachovať.`
+- Before `a, i, aj, ani, alebo, či` joining main clauses a comma is not written, but PSP allows one when the relation is clearly contrastive or gradational (`Koniec fašiangov tu, a zima nepopúšťa`). Do not flag either form.
+- Quoted speech: the comma of the introducing clause goes before the closing quote, `„Večer neprídem,“ povedal a odišiel.` A full stop, `?` or `!` of a whole quoted sentence also stands before the closing quote; for a single quoted word or phrase the closing quote comes first, `„impozantný výkon“, ako sa hovorilo.`
 
 ### Bodka, výkričník (52–55)
 - No full stop after headings, captions, signs, short notices, field values in forms.
@@ -66,6 +73,8 @@ Page numbers below are PDF pages. References such as `s. 96` inside the PDF text
 - Spojovník `-` has none: `slovensko-český`, `3-izbový`, `7,5-percentný`.
 - Slovak quotes: `„text“`.
 - `…` is attached to the unfinished word: `Odosielam…`.
+- Spojovník: compound adjectives of separate parts `slovensko-český`, `literárno-hudobný`; one unit, no hyphen: `žltozelený`, `vedeckovýskumný`, `blízkovýchodný`. Digits + suffix: `3-izbový`, `45-ročný`, `2- a 5-litrový`. Approximation `dva-tri týždne`. Do not use a hyphen for `stredné odborné učilište stavebné`.
+- Dvojbodka: introduces a list or an explanation (`Kolesá rozoznávame: diskové, lúčové.`), direct speech and ratios and scores, written without spaces around the colon per PSP's note (`1:4`, `0:0`). Bodkočiarka: separates larger parts of a long sentence or list groups.
 
 ### Čísla (24, 59)
 - Decimal comma: `10,25`. Group long numbers with spaces: `28 565`. Years without a space.
@@ -81,7 +90,13 @@ Page numbers below are PDF pages. References such as `s. 96` inside the PDF text
 - Predpona `s-` before voiceless consonants, `z-` before voiced ones and vowels, always `zo-`: `sčítať`, `zblízka`, `zorganizovať`.
 - Predložka `z/zo` + genitive, `s/so` + instrumental, whatever the pronunciation.
 - No mäkčeň on `d, t, n, l` before `e, i, í` in native words.
-- Rytmické krátenie: pages 70–72.
+- Rytmické krátenie (70–72): two long syllables do not stand next to each other inside a word, so an ending after a long syllable is short. Long = long vowel, diphthong (`ia, ie, iu, ô`), long `ĺ, ŕ`. Pairs, long stem → short ending, then the same ending after a short stem:
+  - Adjectives: `krásny, krásneho, krásnym` (not `krásného, krásným`) but `pekný, pekného, pekným`. Likewise `čierny, čiernemu, čiernym` but `cudzí, cudzieho`.
+  - Dat. and loc. pl. of f. and n.: `riekam, riekach`, `miestam, miestach`, but `ženám, ženách`, `mestám, mestách`.
+  - Verbs: `chválim, chváliš, chvália` but `robím, robíš, robia`; `spievam, spievaš`, but `volám, voláš`.
+  - Gen. pl.: `čiarok, sviečok, okienok` (after long) but `matiek, učiteliek` (after short); doublets `výher/výhier, číslo – čísel/čísiel`.
+  - Suffixes after a long syllable: `vrátnik, lekárnik, mliečny, európsky, taliansky, bábkar, mliekareň` (not `-ník, -ný, -ský, -ár`).
+  - Exceptions (no shortening): `lístie – lístia – lístiu`, gen. pl. `básní, piesní`, `krokodílí, páví`, `rozumieť` type (`zmúdriem, zmúdrie`), 3rd pl. `chvália, ľúbia`, `-iar` (`míliar, bieliareň`), compounds (`tisícnásobný, druhýkrát`), `niekým, niečím`, prefixes `ná-, zá-, sú-` (`nátierka, zásielka, súčiastka`).
 
 ## Naturalness pass (style, not spelling)
 
